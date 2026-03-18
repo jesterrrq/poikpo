@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container text-center">
+    
+    <h1>Форма регистрации</h1>
+    <div class="container">
+      <div class="row">
+        <form method="post" action="" name="form_reg" id="form_reg">
+          <div class="mb-3">
+            <label for="nickname" class="form-label">Ваш никнейм</label>
+            <input
+              type="text"
+              class="form-control"
+              id="nickname"
+              name="nickname"
+              aria-describedby="nicknameHelp"
+            />
+            <div id="nicknameHelp" class="form-text">
+              Мы никогда никому не передадим ваши данные.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label"
+              >Пароль</label
+            >
+            <input
+              type="password"
+              class="form-control"
+              id="exampleInputPassword1"
+              name="exampleInputPassword1"
+            />
+          </div>
+          <div class="mb-3 form-check">
+            <input
+              type="checkbox"
+              class="form-check-input"
+              id="exampleCheck1"
+              name="exampleCheck1"
+            />
+            <label class="form-check-label" for="exampleCheck1"
+              >Соглашаетесь со всеми нашими условиями</label
+            >
+          </div>
+          <button
+            type="submit"
+            name="btn_reg"
+            id="btn_reg"
+            class="btn btn-primary"
+          >
+            Отправить
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script
+    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"
+  ></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
